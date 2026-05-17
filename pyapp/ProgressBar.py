@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
 
+import sys
 import time
 from subprocess import Popen, PIPE
 
@@ -9,6 +10,46 @@ import alfred
 
 WORKFLOW_DIR = alfred.get_workflow_dir()
 CD_PATH = f"{WORKFLOW_DIR}/cocoaDialog.app/Contents/MacOS/cocoaDialog"
+
+
+def _spawn_cocoa_dialog(cmd):
+    """Spawn cocoaDialog. Return the Popen on success, or None if it can't
+    run (e.g. on Apple Silicon without Rosetta the bundled x86_64-only
+    cocoaDialog fails with `OSError: [Errno 86] Bad CPU type in executable`).
+    Failing soft here keeps the import flow alive — without this guard, the
+    worker process that owns the progress bar dies and the parent waits
+    forever on its result queue.
+    """
+    try:
+        return Popen(cmd, stdin=PIPE, encoding="utf-8")
+    except OSError as e:
+        print(
+            f"[ProgressBar] cocoaDialog unavailable ({e}); "
+            "falling back to stderr progress.",
+            file=sys.stderr,
+        )
+        return None
+
+
+class _StderrBar:
+    """Drop-in stand-in for cocoaDialog.proc when the real binary is
+    unusable. Accepts writes/flushes/kill silently and just echoes to
+    stderr so the user still sees progress in Alfred's debugger."""
+
+    def __init__(self):
+        class _Stdin:
+            def write(self_inner, s):
+                # cocoaDialog protocol is "<percent> <message>\n"; pass
+                # the line through verbatim so the user can read it.
+                sys.stderr.write(s)
+
+            def flush(self_inner):
+                sys.stderr.flush()
+
+        self.stdin = _Stdin()
+
+    def kill(self):
+        pass
 
 
 class ProgressBar:
@@ -24,22 +65,29 @@ class ProgressBar:
             "--percent",
             str(percent),
         ]
-        self.proc = Popen(cmd, stdin=PIPE, encoding="utf-8")
+        self.proc = _spawn_cocoa_dialog(cmd) or _StderrBar()
         self.message = message
         self.start_time = time.time()
 
     def update(self, percent, message):
         elapsed_seconds = time.time() - self.start_time
-        estimated_total_seconds = elapsed_seconds * 100 / percent
+        estimated_total_seconds = elapsed_seconds * 100 / max(percent, 1e-6)
         estimated_remaining_seconds = estimated_total_seconds - elapsed_seconds
         rs = int(estimated_remaining_seconds) % 60
         rm = int(estimated_remaining_seconds) // 60
         eta_n_message = f"[ETA {rm:02d}:{rs:02d}] {message}"
-        self.proc.stdin.write(f"{int(percent)} {eta_n_message}\n")
-        self.proc.stdin.flush()
+        try:
+            self.proc.stdin.write(f"{int(percent)} {eta_n_message}\n")
+            self.proc.stdin.flush()
+        except (OSError, ValueError, BrokenPipeError):
+            # cocoaDialog died mid-run; degrade to stderr for the rest.
+            self.proc = _StderrBar()
 
     def finish(self):
-        self.proc.kill()
+        try:
+            self.proc.kill()
+        except Exception:
+            pass
 
 
 class IndefiniteProgressBar:
@@ -54,7 +102,7 @@ class IndefiniteProgressBar:
             message,
             "--indeterminate",
         ]
-        self.proc = Popen(cmd, stdin=PIPE, encoding="utf-8")
+        self.proc = _spawn_cocoa_dialog(cmd) or _StderrBar()
         self.message = message
         self.start_time = time.time()
 
@@ -63,11 +111,17 @@ class IndefiniteProgressBar:
         es = int(elapsed_seconds) % 60
         em = int(elapsed_seconds) // 60
         time_n_message = f"[Elapsed {em:02d}:{es:02d}] {message}"
-        self.proc.stdin.write(f"0 {time_n_message}\n")
-        self.proc.stdin.flush()
+        try:
+            self.proc.stdin.write(f"0 {time_n_message}\n")
+            self.proc.stdin.flush()
+        except (OSError, ValueError, BrokenPipeError):
+            self.proc = _StderrBar()
 
     def finish(self):
-        self.proc.kill()
+        try:
+            self.proc.kill()
+        except Exception:
+            pass
 
 
 class NoOpAcc:

@@ -170,5 +170,28 @@ class WorkflowGraph:
     def getOutputCount(self, router):
         return len(router["config"]["conditions"])
 
+    def newClipboardOutput(self, note, autopaste=False):
+        clip_uuid = mkuid()
+        clip = {
+            "type": "alfred.workflow.output.clipboard",
+            "uid": clip_uuid,
+            "version": 3,
+            "config": {
+                "autopaste": bool(autopaste),
+                "clipboardtext": "{query}",
+                "ignoredynamicplaceholders": False,
+                "transient": False,
+            },
+        }
+        self.wf["objects"].append(clip)
+        self.wf["uidata"][clip_uuid] = {
+            "note": note,
+            "noexport": 1,
+            "xpos": 0,
+            "ypos": 0,
+        }
+        self.wf["connections"][clip_uuid] = []
+        return clip
+
     def save(self):
         plist.dump(self.wf, self.plist_path)

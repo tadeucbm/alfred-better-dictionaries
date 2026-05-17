@@ -1,0 +1,1832 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>bundleid</key>
+	<string>mr.pennyworth.betterDicts</string>
+	<key>connections</key>
+	<dict>
+		<key>05363744-1506-4D04-B32E-65BEB359D0B2</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>07542750-62D5-4658-B992-090595513ACF</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
+		<key>109FB88E-6186-446C-AB65-C373EA900987</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>60791FE6-09E7-4A91-9C29-2E81D9492611</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
+		<key>144E72F0-97B5-44B6-BFB2-163409B9019B</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>CE509E43-D9A7-4B99-AFA6-6FEEB4D26442</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
+		<key>18D17FBB-4E03-4E94-9802-19E31E8C516C</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>31F0971B-EEAC-47C1-8132-C34467C22DD3</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
+		<key>198E6054-842E-4519-BEBA-8F2698EEC1F7</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>07542750-62D5-4658-B992-090595513ACF</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
+		<key>20D38440-F936-46C0-B86E-DBD7028AFDB7</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>7D522442-A9A5-4103-AC3E-5373DB98AC9F</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
+		<key>29F7F338-2B96-43C0-A429-19810757504C</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>6E224CAA-82D7-45F9-9037-58E8D3C2F854</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
+		<key>31CA67CC-179A-480F-898D-36E031108A96</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>679EC02D-FC57-4799-93F9-4498F7CF3D0F</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
+		<key>31F0971B-EEAC-47C1-8132-C34467C22DD3</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>F7170828-96FA-4241-A50B-974496E7A1FC</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
+		<key>5F2298EA-894F-4017-BD87-6120B0E7FFF6</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>EA71FA7B-F359-4998-9657-DA10E2644E4F</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
+		<key>60791FE6-09E7-4A91-9C29-2E81D9492611</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>679EC02D-FC57-4799-93F9-4498F7CF3D0F</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
+		<key>679EC02D-FC57-4799-93F9-4498F7CF3D0F</key>
+		<array/>
+		<key>6F7CEEFB-7CA2-431D-896F-D6A713964B57</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>FC218252-D491-4B11-A89A-C63B3C9E6795</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
+		<key>761778DB-3FD1-4498-9E85-CDE066A12538</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>CE509E43-D9A7-4B99-AFA6-6FEEB4D26442</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
+		<key>87974FBD-8D00-4C48-867B-AD25789AFA4E</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>FC218252-D491-4B11-A89A-C63B3C9E6795</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
+		<key>8AB07846-96C7-4410-B442-8115A8099817</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>07542750-62D5-4658-B992-090595513ACF</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
+		<key>B1C33335-D970-4488-8953-913D6C7E3D6F</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>402C89C1-C3F3-4786-9683-19ACD884E06E</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
+		<key>C66C40F9-EA29-407D-981A-4A4EF6A09E86</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>31CA67CC-179A-480F-898D-36E031108A96</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
+		<key>C6850BD6-BCFE-456F-AF77-59A4F8F5D50A</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>29F7F338-2B96-43C0-A429-19810757504C</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
+		<key>CE509E43-D9A7-4B99-AFA6-6FEEB4D26442</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>4304F5B0-5EE4-4190-8C7A-3D3BF945DBD9</string>
+				<key>modifiers</key>
+				<integer>1048576</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+			<dict>
+				<key>destinationuid</key>
+				<string>07542750-62D5-4658-B992-090595513ACF</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
+		<key>D5CD47DF-5B1A-4F3C-A157-439E83DAF8A4</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>07542750-62D5-4658-B992-090595513ACF</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
+		<key>DAF11780-1DF3-4619-8FDB-D04273A9D9C9</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>FC218252-D491-4B11-A89A-C63B3C9E6795</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
+		<key>DDCF3ACD-B514-4FA9-BA97-C76C9A33B97E</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>8AB07846-96C7-4410-B442-8115A8099817</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
+		<key>EAFA3DE4-7416-4CD3-94A2-91E6A70F554B</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>CE509E43-D9A7-4B99-AFA6-6FEEB4D26442</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
+		<key>F7170828-96FA-4241-A50B-974496E7A1FC</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>EAFA3DE4-7416-4CD3-94A2-91E6A70F554B</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>sourceoutputuid</key>
+				<string>92307DED-E117-458E-BCD0-06C64248AB1F</string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+			<dict>
+				<key>destinationuid</key>
+				<string>87974FBD-8D00-4C48-867B-AD25789AFA4E</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>sourceoutputuid</key>
+				<string>13A728A8-92C3-447C-BFA7-28D76AB2C5B8</string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
+		<key>FC218252-D491-4B11-A89A-C63B3C9E6795</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>4304F5B0-5EE4-4190-8C7A-3D3BF945DBD9</string>
+				<key>modifiers</key>
+				<integer>1048576</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+			<dict>
+				<key>destinationuid</key>
+				<string>07542750-62D5-4658-B992-090595513ACF</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
+	</dict>
+	<key>createdby</key>
+	<string>Mr. Pennyworth</string>
+	<key>description</key>
+	<string>with live preview and IPA pronunciation</string>
+	<key>disabled</key>
+	<false/>
+	<key>name</key>
+	<string>Better Dictionaries</string>
+	<key>objects</key>
+	<array>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>text</key>
+				<string>dummy</string>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.trigger.fallback</string>
+			<key>uid</key>
+			<string>144E72F0-97B5-44B6-BFB2-163409B9019B</string>
+			<key>version</key>
+			<integer>1</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>concurrently</key>
+				<false/>
+				<key>escaping</key>
+				<integer>102</integer>
+				<key>script</key>
+				<string>query=$1
+/sayipa "$query"</string>
+				<key>scriptargtype</key>
+				<integer>1</integer>
+				<key>scriptfile</key>
+				<string>sayipa.sh</string>
+				<key>type</key>
+				<integer>8</integer>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.action.script</string>
+			<key>uid</key>
+			<string>4304F5B0-5EE4-4190-8C7A-3D3BF945DBD9</string>
+			<key>version</key>
+			<integer>2</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>action</key>
+				<integer>0</integer>
+				<key>argument</key>
+				<integer>0</integer>
+				<key>focusedappvariable</key>
+				<false/>
+				<key>focusedappvariablename</key>
+				<string></string>
+				<key>hotkey</key>
+				<integer>0</integer>
+				<key>hotmod</key>
+				<integer>0</integer>
+				<key>hotstring</key>
+				<string></string>
+				<key>leftcursor</key>
+				<false/>
+				<key>modsmode</key>
+				<integer>0</integer>
+				<key>relatedAppsMode</key>
+				<integer>0</integer>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.trigger.hotkey</string>
+			<key>uid</key>
+			<string>761778DB-3FD1-4498-9E85-CDE066A12538</string>
+			<key>version</key>
+			<integer>2</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>alfredfiltersresults</key>
+				<false/>
+				<key>alfredfiltersresultsmatchmode</key>
+				<integer>1</integer>
+				<key>argumenttreatemptyqueryasnil</key>
+				<true/>
+				<key>argumenttrimmode</key>
+				<integer>0</integer>
+				<key>argumenttype</key>
+				<integer>0</integer>
+				<key>escaping</key>
+				<integer>102</integer>
+				<key>queuedelaycustom</key>
+				<integer>3</integer>
+				<key>queuedelayimmediatelyinitially</key>
+				<true/>
+				<key>queuedelaymode</key>
+				<integer>0</integer>
+				<key>queuemode</key>
+				<integer>2</integer>
+				<key>runningsubtext</key>
+				<string></string>
+				<key>script</key>
+				<string></string>
+				<key>scriptargtype</key>
+				<integer>1</integer>
+				<key>scriptfile</key>
+				<string></string>
+				<key>subtext</key>
+				<string></string>
+				<key>title</key>
+				<string>dummy</string>
+				<key>type</key>
+				<integer>0</integer>
+				<key>withspace</key>
+				<false/>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.input.scriptfilter</string>
+			<key>uid</key>
+			<string>CE509E43-D9A7-4B99-AFA6-6FEEB4D26442</string>
+			<key>version</key>
+			<integer>3</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>alfredfiltersresults</key>
+				<true/>
+				<key>alfredfiltersresultsmatchmode</key>
+				<integer>2</integer>
+				<key>argumenttreatemptyqueryasnil</key>
+				<true/>
+				<key>argumenttrimmode</key>
+				<integer>0</integer>
+				<key>argumenttype</key>
+				<integer>1</integer>
+				<key>escaping</key>
+				<integer>102</integer>
+				<key>keyword</key>
+				<string>lookup</string>
+				<key>queuedelaycustom</key>
+				<integer>3</integer>
+				<key>queuedelayimmediatelyinitially</key>
+				<true/>
+				<key>queuedelaymode</key>
+				<integer>0</integer>
+				<key>queuemode</key>
+				<integer>2</integer>
+				<key>runningsubtext</key>
+				<string>loading...</string>
+				<key>script</key>
+				<string>cat "$alfred_workflow_data/imported.json"</string>
+				<key>scriptargtype</key>
+				<integer>1</integer>
+				<key>scriptfile</key>
+				<string></string>
+				<key>subtext</key>
+				<string>keyword: 'lookup'</string>
+				<key>title</key>
+				<string>Look a word up in a BetterDictionary</string>
+				<key>type</key>
+				<integer>0</integer>
+				<key>withspace</key>
+				<true/>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.input.scriptfilter</string>
+			<key>uid</key>
+			<string>18D17FBB-4E03-4E94-9802-19E31E8C516C</string>
+			<key>version</key>
+			<integer>3</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>conditions</key>
+				<array>
+					<dict>
+						<key>inputstring</key>
+						<string>{var:dict_id}</string>
+						<key>matchcasesensitive</key>
+						<false/>
+						<key>matchmode</key>
+						<integer>0</integer>
+						<key>matchstring</key>
+						<string>dummy</string>
+						<key>outputlabel</key>
+						<string>dummy-dummy-dummy-dummy</string>
+						<key>uid</key>
+						<string>92307DED-E117-458E-BCD0-06C64248AB1F</string>
+					</dict>
+					<dict>
+						<key>inputstring</key>
+						<string>{var:dict_id}</string>
+						<key>matchcasesensitive</key>
+						<false/>
+						<key>matchmode</key>
+						<integer>0</integer>
+						<key>matchstring</key>
+						<string>com-apple-dictionary-ODE</string>
+						<key>outputlabel</key>
+						<string>com-apple-dictionary-ODE</string>
+						<key>uid</key>
+						<string>13A728A8-92C3-447C-BFA7-28D76AB2C5B8</string>
+					</dict>
+				</array>
+				<key>elselabel</key>
+				<string>else</string>
+				<key>hideelse</key>
+				<false/>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.utility.conditional</string>
+			<key>uid</key>
+			<string>F7170828-96FA-4241-A50B-974496E7A1FC</string>
+			<key>version</key>
+			<integer>1</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>argument</key>
+				<string></string>
+				<key>passthroughargument</key>
+				<false/>
+				<key>variables</key>
+				<dict>
+					<key>dict_id</key>
+					<string>{query}</string>
+				</dict>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.utility.argument</string>
+			<key>uid</key>
+			<string>31F0971B-EEAC-47C1-8132-C34467C22DD3</string>
+			<key>version</key>
+			<integer>1</integer>
+		</dict>
+		<dict>
+			<key>type</key>
+			<string>alfred.workflow.utility.junction</string>
+			<key>uid</key>
+			<string>EAFA3DE4-7416-4CD3-94A2-91E6A70F554B</string>
+			<key>version</key>
+			<integer>1</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>autopaste</key>
+				<false/>
+				<key>clipboardtext</key>
+				<string>{query}</string>
+				<key>ignoredynamicplaceholders</key>
+				<false/>
+				<key>transient</key>
+				<false/>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.output.clipboard</string>
+			<key>uid</key>
+			<string>679EC02D-FC57-4799-93F9-4498F7CF3D0F</string>
+			<key>version</key>
+			<integer>3</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>openwith</key>
+				<string></string>
+				<key>sourcefile</key>
+				<string></string>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.action.openfile</string>
+			<key>uid</key>
+			<string>07542750-62D5-4658-B992-090595513ACF</string>
+			<key>version</key>
+			<integer>3</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>text</key>
+				<string>search Oxford Dictionary of English</string>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.trigger.fallback</string>
+			<key>uid</key>
+			<string>DAF11780-1DF3-4619-8FDB-D04273A9D9C9</string>
+			<key>version</key>
+			<integer>1</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>action</key>
+				<integer>0</integer>
+				<key>argument</key>
+				<integer>0</integer>
+				<key>focusedappvariable</key>
+				<false/>
+				<key>focusedappvariablename</key>
+				<string></string>
+				<key>hotkey</key>
+				<integer>44</integer>
+				<key>hotmod</key>
+				<integer>786432</integer>
+				<key>hotstring</key>
+				<string>/</string>
+				<key>leftcursor</key>
+				<false/>
+				<key>modsmode</key>
+				<integer>0</integer>
+				<key>relatedAppsMode</key>
+				<integer>0</integer>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.trigger.hotkey</string>
+			<key>uid</key>
+			<string>6F7CEEFB-7CA2-431D-896F-D6A713964B57</string>
+			<key>version</key>
+			<integer>2</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>alfredfiltersresults</key>
+				<false/>
+				<key>alfredfiltersresultsmatchmode</key>
+				<integer>1</integer>
+				<key>argumenttreatemptyqueryasnil</key>
+				<true/>
+				<key>argumenttrimmode</key>
+				<integer>0</integer>
+				<key>argumenttype</key>
+				<integer>1</integer>
+				<key>escaping</key>
+				<integer>102</integer>
+				<key>keyword</key>
+				<string>def</string>
+				<key>queuedelaycustom</key>
+				<integer>3</integer>
+				<key>queuedelayimmediatelyinitially</key>
+				<true/>
+				<key>queuedelaymode</key>
+				<integer>0</integer>
+				<key>queuemode</key>
+				<integer>2</integer>
+				<key>runningsubtext</key>
+				<string>loading...</string>
+				<key>script</key>
+				<string>open -g ./AlfredExtraPane.app
+
+query="$1"
+
+./search.sh "$query" "com-apple-dictionary-ODE"</string>
+				<key>scriptargtype</key>
+				<integer>1</integer>
+				<key>scriptfile</key>
+				<string></string>
+				<key>subtext</key>
+				<string></string>
+				<key>title</key>
+				<string>search Oxford Dictionary of English</string>
+				<key>type</key>
+				<integer>0</integer>
+				<key>withspace</key>
+				<true/>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.input.scriptfilter</string>
+			<key>uid</key>
+			<string>FC218252-D491-4B11-A89A-C63B3C9E6795</string>
+			<key>version</key>
+			<integer>3</integer>
+		</dict>
+		<dict>
+			<key>type</key>
+			<string>alfred.workflow.utility.junction</string>
+			<key>uid</key>
+			<string>87974FBD-8D00-4C48-867B-AD25789AFA4E</string>
+			<key>version</key>
+			<integer>1</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>concurrently</key>
+				<false/>
+				<key>escaping</key>
+				<integer>102</integer>
+				<key>script</key>
+				<string>function confirm() {
+./cocoadialog.app/Contents/MacOS/cocoaDialog \
+  yesno-msgbox \
+  --no-cancel \
+  --title 'Factory Reset BetterDict' \
+  --label 'This will delete the HTML previews and search index. You can re-import the dictionaries later.' \
+  --alert 'Do you really want to delete all imported dictionaries?'
+}
+
+if [ "$(confirm)" = "1" ]; then
+  killall alfred-dict-server
+  ./setup.sh
+  "$alfred_workflow_data/.venv/bin/python" pyapp/BetterDict.py factory-reset "$alfred_workflow_data"
+fi</string>
+				<key>scriptargtype</key>
+				<integer>1</integer>
+				<key>scriptfile</key>
+				<string></string>
+				<key>type</key>
+				<integer>0</integer>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.action.script</string>
+			<key>uid</key>
+			<string>402C89C1-C3F3-4786-9683-19ACD884E06E</string>
+			<key>version</key>
+			<integer>2</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>argumenttype</key>
+				<integer>2</integer>
+				<key>keyword</key>
+				<string>.dict-factory-reset</string>
+				<key>subtext</key>
+				<string>keyword: '.dict-factory-reset'</string>
+				<key>text</key>
+				<string>Factory Reset BetterDictionary: Clear All Imported</string>
+				<key>withspace</key>
+				<false/>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.input.keyword</string>
+			<key>uid</key>
+			<string>B1C33335-D970-4488-8953-913D6C7E3D6F</string>
+			<key>version</key>
+			<integer>1</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>concurrently</key>
+				<false/>
+				<key>escaping</key>
+				<integer>102</integer>
+				<key>script</key>
+				<string>query=$1
+
+mkdir -p "$alfred_workflow_data"
+./setup.sh
+"$alfred_workflow_data/.venv/bin/python" pyapp/BetterDict.py import "$query" "$alfred_workflow_data"</string>
+				<key>scriptargtype</key>
+				<integer>1</integer>
+				<key>scriptfile</key>
+				<string></string>
+				<key>type</key>
+				<integer>0</integer>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.action.script</string>
+			<key>uid</key>
+			<string>29F7F338-2B96-43C0-A429-19810757504C</string>
+			<key>version</key>
+			<integer>2</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>alfredfiltersresults</key>
+				<true/>
+				<key>alfredfiltersresultsmatchmode</key>
+				<integer>2</integer>
+				<key>argumenttreatemptyqueryasnil</key>
+				<true/>
+				<key>argumenttrimmode</key>
+				<integer>0</integer>
+				<key>argumenttype</key>
+				<integer>1</integer>
+				<key>escaping</key>
+				<integer>102</integer>
+				<key>keyword</key>
+				<string>.dict-import</string>
+				<key>queuedelaycustom</key>
+				<integer>3</integer>
+				<key>queuedelayimmediatelyinitially</key>
+				<true/>
+				<key>queuedelaymode</key>
+				<integer>0</integer>
+				<key>queuemode</key>
+				<integer>2</integer>
+				<key>runningsubtext</key>
+				<string>loading...</string>
+				<key>script</key>
+				<string>mkdir -p "$alfred_workflow_data"
+./setup.sh
+"$alfred_workflow_data/.venv/bin/python" pyapp/BetterDict.py list-unimported "$alfred_workflow_data"</string>
+				<key>scriptargtype</key>
+				<integer>1</integer>
+				<key>scriptfile</key>
+				<string></string>
+				<key>subtext</key>
+				<string>keyword: '.dict-import'</string>
+				<key>title</key>
+				<string>Import a dictionary into BetterDictionary</string>
+				<key>type</key>
+				<integer>0</integer>
+				<key>withspace</key>
+				<true/>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.input.scriptfilter</string>
+			<key>uid</key>
+			<string>C6850BD6-BCFE-456F-AF77-59A4F8F5D50A</string>
+			<key>version</key>
+			<integer>3</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>lastpathcomponent</key>
+				<false/>
+				<key>onlyshowifquerypopulated</key>
+				<false/>
+				<key>removeextension</key>
+				<false/>
+				<key>text</key>
+				<string></string>
+				<key>title</key>
+				<string>Dictionary Imported!</string>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.output.notification</string>
+			<key>uid</key>
+			<string>6E224CAA-82D7-45F9-9037-58E8D3C2F854</string>
+			<key>version</key>
+			<integer>1</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>alfredfiltersresults</key>
+				<false/>
+				<key>alfredfiltersresultsmatchmode</key>
+				<integer>1</integer>
+				<key>argumenttreatemptyqueryasnil</key>
+				<true/>
+				<key>argumenttrimmode</key>
+				<integer>0</integer>
+				<key>argumenttype</key>
+				<integer>1</integer>
+				<key>escaping</key>
+				<integer>102</integer>
+				<key>keyword</key>
+				<string>wiki</string>
+				<key>queuedelaycustom</key>
+				<integer>3</integer>
+				<key>queuedelayimmediatelyinitially</key>
+				<true/>
+				<key>queuedelaymode</key>
+				<integer>0</integer>
+				<key>queuemode</key>
+				<integer>2</integer>
+				<key>runningsubtext</key>
+				<string>loading...</string>
+				<key>script</key>
+				<string>open -g ./AlfredExtraPane.app 2&gt; /dev/null || true
+
+query="$1"
+
+./wiki.sh "$query"</string>
+				<key>scriptargtype</key>
+				<integer>1</integer>
+				<key>scriptfile</key>
+				<string></string>
+				<key>subtext</key>
+				<string></string>
+				<key>title</key>
+				<string>search Wikipedia</string>
+				<key>type</key>
+				<integer>0</integer>
+				<key>withspace</key>
+				<true/>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.input.scriptfilter</string>
+			<key>uid</key>
+			<string>198E6054-842E-4519-BEBA-8F2698EEC1F7</string>
+			<key>version</key>
+			<integer>3</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>argumenttype</key>
+				<integer>2</integer>
+				<key>keyword</key>
+				<string>.dict-data</string>
+				<key>subtext</key>
+				<string>keyword: '.dict-data'</string>
+				<key>text</key>
+				<string>Open Dictionary Data Folder</string>
+				<key>withspace</key>
+				<false/>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.input.keyword</string>
+			<key>uid</key>
+			<string>5F2298EA-894F-4017-BD87-6120B0E7FFF6</string>
+			<key>version</key>
+			<integer>1</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>concurrently</key>
+				<false/>
+				<key>escaping</key>
+				<integer>102</integer>
+				<key>script</key>
+				<string>DIR="$alfred_workflow_data"
+
+if [ ! -d "$DIR" ]; then
+   mkdir -p "$DIR"
+fi
+
+open "$DIR"</string>
+				<key>scriptargtype</key>
+				<integer>1</integer>
+				<key>scriptfile</key>
+				<string></string>
+				<key>type</key>
+				<integer>0</integer>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.action.script</string>
+			<key>uid</key>
+			<string>EA71FA7B-F359-4998-9657-DA10E2644E4F</string>
+			<key>version</key>
+			<integer>2</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>alfredfiltersresults</key>
+				<false/>
+				<key>alfredfiltersresultsmatchmode</key>
+				<integer>1</integer>
+				<key>argumenttreatemptyqueryasnil</key>
+				<true/>
+				<key>argumenttrimmode</key>
+				<integer>0</integer>
+				<key>argumenttype</key>
+				<integer>1</integer>
+				<key>escaping</key>
+				<integer>102</integer>
+				<key>keyword</key>
+				<string>ddg</string>
+				<key>queuedelaycustom</key>
+				<integer>3</integer>
+				<key>queuedelayimmediatelyinitially</key>
+				<true/>
+				<key>queuedelaymode</key>
+				<integer>0</integer>
+				<key>queuemode</key>
+				<integer>2</integer>
+				<key>runningsubtext</key>
+				<string>loading...</string>
+				<key>script</key>
+				<string>open -g ./AlfredExtraPane.app 2&gt; /dev/null || true
+
+query="$1"
+
+./ddg.sh "$query"</string>
+				<key>scriptargtype</key>
+				<integer>1</integer>
+				<key>scriptfile</key>
+				<string></string>
+				<key>subtext</key>
+				<string></string>
+				<key>title</key>
+				<string>DuckDuckGo Instant Answer</string>
+				<key>type</key>
+				<integer>0</integer>
+				<key>withspace</key>
+				<true/>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.input.scriptfilter</string>
+			<key>uid</key>
+			<string>D5CD47DF-5B1A-4F3C-A157-439E83DAF8A4</string>
+			<key>version</key>
+			<integer>3</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>openwith</key>
+				<string></string>
+				<key>sourcefile</key>
+				<string></string>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.action.openfile</string>
+			<key>uid</key>
+			<string>7D522442-A9A5-4103-AC3E-5373DB98AC9F</string>
+			<key>version</key>
+			<integer>3</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>alfredfiltersresults</key>
+				<false/>
+				<key>alfredfiltersresultsmatchmode</key>
+				<integer>0</integer>
+				<key>argumenttreatemptyqueryasnil</key>
+				<true/>
+				<key>argumenttrimmode</key>
+				<integer>0</integer>
+				<key>argumenttype</key>
+				<integer>2</integer>
+				<key>escaping</key>
+				<integer>102</integer>
+				<key>keyword</key>
+				<string>.dict-css</string>
+				<key>queuedelaycustom</key>
+				<integer>3</integer>
+				<key>queuedelayimmediatelyinitially</key>
+				<true/>
+				<key>queuedelaymode</key>
+				<integer>0</integer>
+				<key>queuemode</key>
+				<integer>1</integer>
+				<key>runningsubtext</key>
+				<string></string>
+				<key>script</key>
+				<string>cat &lt;&lt;EOF
+{"items": [
+    {
+        "uid": "desktop",
+        "type": "file",
+        "title": "dict-entry.css",
+        "arg": "dict-entry.css",
+        "autocomplete": "dict-entry.css",
+        "icon": {
+            "type": "fileicon",
+            "path": "dict-entry.css"
+        }
+    }
+]}
+EOF</string>
+				<key>scriptargtype</key>
+				<integer>1</integer>
+				<key>scriptfile</key>
+				<string></string>
+				<key>subtext</key>
+				<string>edit this file to change Better Dictionaries appearance</string>
+				<key>title</key>
+				<string>Better Dictionaries Stylesheet</string>
+				<key>type</key>
+				<integer>11</integer>
+				<key>withspace</key>
+				<false/>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.input.scriptfilter</string>
+			<key>uid</key>
+			<string>20D38440-F936-46C0-B86E-DBD7028AFDB7</string>
+			<key>version</key>
+			<integer>3</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>alfredfiltersresults</key>
+				<false/>
+				<key>alfredfiltersresultsmatchmode</key>
+				<integer>1</integer>
+				<key>argumenttreatemptyqueryasnil</key>
+				<true/>
+				<key>argumenttrimmode</key>
+				<integer>0</integer>
+				<key>argumenttype</key>
+				<integer>1</integer>
+				<key>escaping</key>
+				<integer>102</integer>
+				<key>keyword</key>
+				<string>urban</string>
+				<key>queuedelaycustom</key>
+				<integer>3</integer>
+				<key>queuedelayimmediatelyinitially</key>
+				<true/>
+				<key>queuedelaymode</key>
+				<integer>0</integer>
+				<key>queuemode</key>
+				<integer>2</integer>
+				<key>runningsubtext</key>
+				<string>loading...</string>
+				<key>script</key>
+				<string>open -g ./AlfredExtraPane.app 2&gt; /dev/null || true
+
+query="$1"
+
+./urban.sh "$query"</string>
+				<key>scriptargtype</key>
+				<integer>1</integer>
+				<key>scriptfile</key>
+				<string></string>
+				<key>subtext</key>
+				<string></string>
+				<key>title</key>
+				<string>search Urban Dictionary</string>
+				<key>type</key>
+				<integer>0</integer>
+				<key>withspace</key>
+				<true/>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.input.scriptfilter</string>
+			<key>uid</key>
+			<string>05363744-1506-4D04-B32E-65BEB359D0B2</string>
+			<key>version</key>
+			<integer>3</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>action</key>
+				<integer>0</integer>
+				<key>argument</key>
+				<integer>0</integer>
+				<key>focusedappvariable</key>
+				<false/>
+				<key>focusedappvariablename</key>
+				<string></string>
+				<key>hotkey</key>
+				<integer>0</integer>
+				<key>hotmod</key>
+				<integer>0</integer>
+				<key>hotstring</key>
+				<string></string>
+				<key>leftcursor</key>
+				<false/>
+				<key>modsmode</key>
+				<integer>0</integer>
+				<key>relatedAppsMode</key>
+				<integer>0</integer>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.trigger.hotkey</string>
+			<key>uid</key>
+			<string>DDCF3ACD-B514-4FA9-BA97-C76C9A33B97E</string>
+			<key>version</key>
+			<integer>2</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>alfredfiltersresults</key>
+				<false/>
+				<key>alfredfiltersresultsmatchmode</key>
+				<integer>1</integer>
+				<key>argumenttreatemptyqueryasnil</key>
+				<true/>
+				<key>argumenttrimmode</key>
+				<integer>0</integer>
+				<key>argumenttype</key>
+				<integer>1</integer>
+				<key>escaping</key>
+				<integer>102</integer>
+				<key>keyword</key>
+				<string>thes</string>
+				<key>queuedelaycustom</key>
+				<integer>3</integer>
+				<key>queuedelayimmediatelyinitially</key>
+				<true/>
+				<key>queuedelaymode</key>
+				<integer>0</integer>
+				<key>queuemode</key>
+				<integer>2</integer>
+				<key>runningsubtext</key>
+				<string>loading...</string>
+				<key>script</key>
+				<string>open -g ./AlfredExtraPane.app 2&gt; /dev/null || true
+
+query="$1"
+
+./thes.sh "$query"</string>
+				<key>scriptargtype</key>
+				<integer>1</integer>
+				<key>scriptfile</key>
+				<string></string>
+				<key>subtext</key>
+				<string></string>
+				<key>title</key>
+				<string>thesaurus (Datamuse)</string>
+				<key>type</key>
+				<integer>0</integer>
+				<key>withspace</key>
+				<true/>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.input.scriptfilter</string>
+			<key>uid</key>
+			<string>8AB07846-96C7-4410-B442-8115A8099817</string>
+			<key>version</key>
+			<integer>3</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>alfredfiltersresults</key>
+				<false/>
+				<key>alfredfiltersresultsmatchmode</key>
+				<integer>1</integer>
+				<key>argumenttreatemptyqueryasnil</key>
+				<true/>
+				<key>argumenttrimmode</key>
+				<integer>0</integer>
+				<key>argumenttype</key>
+				<integer>1</integer>
+				<key>escaping</key>
+				<integer>102</integer>
+				<key>keyword</key>
+				<string>tr</string>
+				<key>queuedelaycustom</key>
+				<integer>3</integer>
+				<key>queuedelayimmediatelyinitially</key>
+				<true/>
+				<key>queuedelaymode</key>
+				<integer>0</integer>
+				<key>queuemode</key>
+				<integer>2</integer>
+				<key>runningsubtext</key>
+				<string>loading...</string>
+				<key>script</key>
+				<string>open -g ./AlfredExtraPane.app 2&gt; /dev/null || true
+
+query="$1"
+
+./tr.sh "$query"</string>
+				<key>scriptargtype</key>
+				<integer>1</integer>
+				<key>scriptfile</key>
+				<string></string>
+				<key>subtext</key>
+				<string>Primary translation + 3 alternatives · streamed live · on-device LLM</string>
+				<key>title</key>
+				<string>translate PT → EN (on-device)</string>
+				<key>type</key>
+				<integer>0</integer>
+				<key>withspace</key>
+				<true/>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.input.scriptfilter</string>
+			<key>uid</key>
+			<string>31CA67CC-179A-480F-898D-36E031108A96</string>
+			<key>version</key>
+			<integer>3</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>action</key>
+				<integer>0</integer>
+				<key>argument</key>
+				<integer>0</integer>
+				<key>focusedappvariable</key>
+				<false/>
+				<key>focusedappvariablename</key>
+				<string></string>
+				<key>hotkey</key>
+				<integer>39</integer>
+				<key>hotmod</key>
+				<integer>786432</integer>
+				<key>hotstring</key>
+				<string>'</string>
+				<key>leftcursor</key>
+				<false/>
+				<key>modsmode</key>
+				<integer>0</integer>
+				<key>relatedAppsMode</key>
+				<integer>0</integer>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.trigger.hotkey</string>
+			<key>uid</key>
+			<string>C66C40F9-EA29-407D-981A-4A4EF6A09E86</string>
+			<key>version</key>
+			<integer>2</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>alfredfiltersresults</key>
+				<false/>
+				<key>alfredfiltersresultsmatchmode</key>
+				<integer>1</integer>
+				<key>argumenttreatemptyqueryasnil</key>
+				<true/>
+				<key>argumenttrimmode</key>
+				<integer>0</integer>
+				<key>argumenttype</key>
+				<integer>1</integer>
+				<key>escaping</key>
+				<integer>102</integer>
+				<key>keyword</key>
+				<string>wr</string>
+				<key>queuedelaycustom</key>
+				<integer>3</integer>
+				<key>queuedelayimmediatelyinitially</key>
+				<true/>
+				<key>queuedelaymode</key>
+				<integer>0</integer>
+				<key>queuemode</key>
+				<integer>2</integer>
+				<key>runningsubtext</key>
+				<string>loading...</string>
+				<key>script</key>
+				<string>open -g ./AlfredExtraPane.app 2&gt; /dev/null || true
+
+query="$1"
+
+./wr.sh "$query"</string>
+				<key>scriptargtype</key>
+				<integer>1</integer>
+				<key>scriptfile</key>
+				<string></string>
+				<key>subtext</key>
+				<string>4 register rewrites · streamed live · on-device LLM</string>
+				<key>title</key>
+				<string>rewrite EN (on-device)</string>
+				<key>type</key>
+				<integer>0</integer>
+				<key>withspace</key>
+				<true/>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.input.scriptfilter</string>
+			<key>uid</key>
+			<string>60791FE6-09E7-4A91-9C29-2E81D9492611</string>
+			<key>version</key>
+			<integer>3</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>action</key>
+				<integer>0</integer>
+				<key>argument</key>
+				<integer>0</integer>
+				<key>focusedappvariable</key>
+				<false/>
+				<key>focusedappvariablename</key>
+				<string></string>
+				<key>hotkey</key>
+				<integer>50</integer>
+				<key>hotmod</key>
+				<integer>786432</integer>
+				<key>hotstring</key>
+				<string>`</string>
+				<key>leftcursor</key>
+				<false/>
+				<key>modsmode</key>
+				<integer>0</integer>
+				<key>relatedAppsMode</key>
+				<integer>0</integer>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.trigger.hotkey</string>
+			<key>uid</key>
+			<string>109FB88E-6186-446C-AB65-C373EA900987</string>
+			<key>version</key>
+			<integer>2</integer>
+		</dict>
+	</array>
+	<key>readme</key>
+	<string>&lt;h1 align="center"&gt;
+  
+&lt;a href="https://github.com/mr-pennyworth/alfred-better-dictionaries/releases/latest/"&gt;
+  &lt;img src="icon.png" width="16%"&gt;&lt;br/&gt;
+  &lt;img alt="Download"
+       src="https://img.shields.io/github/downloads/mr-pennyworth/alfred-better-dictionaries/total?color=purple&amp;label=Download"&gt;&lt;br/&gt;
+&lt;/a&gt;
+  Better Dictionaries
+&lt;/h1&gt;
+Better search and live previews for built-in macOS dictionaries.
+
+### Features
+ - IPA (phonetic) pronunciations:
+   Press `⌘↩` to hear the pronunciation.
+ - In-Alfred live previews with colors that
+   automatically adapt to Alfred's theme:
+   ![](images/auto-theme.png)
+
+ - Reverse search:
+   ![](images/reverse-search.png)
+
+ - More relevant search results:  
+   left: macOS/Alfred built-in search, right: BetterDict
+   ![](images/built-in-vs-workflow.png)
+
+ - If one word has multiple, unrelated meanings with different
+   origin, they are showed as diffrent entries
+   (in the above example, see "arm" has two entries at the top) 
+
+ - Import any compatible dictionary
+
+
+### Importing a Dictionary
+After importing the workflow, type `.dict-import` into Alfred.
+![](images/import-any.png)
+Select the dictionary you want to import.  
+
+
+### Dictionary-specific Keywords and Hotkeys
+After a dictionary is imported, a script filter and a hotkey trigger
+is automatically created into the workflow editor.  
+
+ - Freshly-installed workflow without any imported dictionaries:
+   ![](images/before-import.png)
+
+ - Two hotkeys and keyword triggers each automatically added after importing
+   two dictionaries. They come pre-labeled with dictionary names:
+   ![](images/after-import.png)
+
+ - This allows you to assign hotkeys and keywords for specific dictionaries.
+   For example, below you can see how I have manually assigned keywords
+   `thesaurus` and `defn` to the thesaurus and dictionary respectively.
+   In addition, I can trigger the dictionary search using `⌃⌥⌘D`.  
+   ![](images/example-assignment.png)
+
+
+### Word Lookup
+You can use the hotkeys/keywords created above for directly searhcing
+specific dictionaries. That's the recommended way for dictionaries
+that you use frequently.
+
+For the infrequently used dictionaries for which you haven't assigned
+any hotkeys/keywords, follow this:
+ 1. Type `lookup` into Alfred. You'll see a list of all dictionaries
+    imported into BetterDict.
+    ![](images/lookup-imported.png)
+ 2. Select the dictionary to search, and type the search query.
+
+
+### Notes and Warnings
+ - On first run after importing/upgrading the workflow, BetterDict bootstraps
+   a local Python environment in Alfred Workflow Data. This can take a bit
+   longer than normal startup.
+
+ - Importing a dictionary could take as much as 30 minutes
+   on old machines or if there's significant CPU activity from other apps.
+
+ - After each mac restart, for the first time when you run
+   the workflow, expect a comparatively slower search.
+   Subsequent searches should be instant.
+
+ - This workflow takes a LOT of space on disk. Take a look at the comparison:
+   ```markdown
+   # Built-in dictionaries
+   Oxford American Writer's Thesaurus:  7 MB
+   New Oxford American Dictionary:     36 MB
+   
+   # After importing into BetterDict
+   Oxford American Writer's Thesaurus: 101 MB (html files)
+   New Oxford American Dictionary:     442 MB (html files)
+   Combined search index of these two: 730 MB (apart from html)
+   ```
+</string>
+	<key>uidata</key>
+	<dict>
+		<key>05363744-1506-4D04-B32E-65BEB359D0B2</key>
+		<dict>
+			<key>note</key>
+			<string>urban live search</string>
+			<key>xpos</key>
+			<real>965</real>
+			<key>ypos</key>
+			<real>755</real>
+		</dict>
+		<key>07542750-62D5-4658-B992-090595513ACF</key>
+		<dict>
+			<key>note</key>
+			<string>Open definition in browser</string>
+			<key>xpos</key>
+			<real>1265</real>
+			<key>ypos</key>
+			<real>195</real>
+		</dict>
+		<key>109FB88E-6186-446C-AB65-C373EA900987</key>
+		<dict>
+			<key>note</key>
+			<string>Oxford Dictionary of English</string>
+			<key>xpos</key>
+			<real>655</real>
+			<key>ypos</key>
+			<real>1345</real>
+		</dict>
+		<key>144E72F0-97B5-44B6-BFB2-163409B9019B</key>
+		<dict>
+			<key>colorindex</key>
+			<integer>9</integer>
+			<key>note</key>
+			<string>dummy fallback search</string>
+			<key>xpos</key>
+			<real>810</real>
+			<key>ypos</key>
+			<real>15</real>
+		</dict>
+		<key>18D17FBB-4E03-4E94-9802-19E31E8C516C</key>
+		<dict>
+			<key>xpos</key>
+			<real>30</real>
+			<key>ypos</key>
+			<real>15</real>
+		</dict>
+		<key>198E6054-842E-4519-BEBA-8F2698EEC1F7</key>
+		<dict>
+			<key>note</key>
+			<string>wiki live search</string>
+			<key>xpos</key>
+			<real>970</real>
+			<key>ypos</key>
+			<real>395</real>
+		</dict>
+		<key>20D38440-F936-46C0-B86E-DBD7028AFDB7</key>
+		<dict>
+			<key>xpos</key>
+			<real>30</real>
+			<key>ypos</key>
+			<real>610</real>
+		</dict>
+		<key>29F7F338-2B96-43C0-A429-19810757504C</key>
+		<dict>
+			<key>xpos</key>
+			<real>185</real>
+			<key>ypos</key>
+			<real>390</real>
+		</dict>
+		<key>31CA67CC-179A-480F-898D-36E031108A96</key>
+		<dict>
+			<key>note</key>
+			<string>tr live translate</string>
+			<key>xpos</key>
+			<real>970</real>
+			<key>ypos</key>
+			<real>1120</real>
+		</dict>
+		<key>31F0971B-EEAC-47C1-8132-C34467C22DD3</key>
+		<dict>
+			<key>xpos</key>
+			<real>150</real>
+			<key>ypos</key>
+			<real>35</real>
+		</dict>
+		<key>402C89C1-C3F3-4786-9683-19ACD884E06E</key>
+		<dict>
+			<key>xpos</key>
+			<real>185</real>
+			<key>ypos</key>
+			<real>280</real>
+		</dict>
+		<key>4304F5B0-5EE4-4190-8C7A-3D3BF945DBD9</key>
+		<dict>
+			<key>note</key>
+			<string>Play pronunciation audio</string>
+			<key>xpos</key>
+			<real>1265</real>
+			<key>ypos</key>
+			<real>15</real>
+		</dict>
+		<key>5F2298EA-894F-4017-BD87-6120B0E7FFF6</key>
+		<dict>
+			<key>xpos</key>
+			<real>30</real>
+			<key>ypos</key>
+			<real>500</real>
+		</dict>
+		<key>60791FE6-09E7-4A91-9C29-2E81D9492611</key>
+		<dict>
+			<key>note</key>
+			<string>wr live rewrite</string>
+			<key>xpos</key>
+			<real>970</real>
+			<key>ypos</key>
+			<real>1340</real>
+		</dict>
+		<key>679EC02D-FC57-4799-93F9-4498F7CF3D0F</key>
+		<dict>
+			<key>note</key>
+			<string>copy result to clipboard</string>
+			<key>xpos</key>
+			<real>1485</real>
+			<key>ypos</key>
+			<real>195</real>
+		</dict>
+		<key>6E224CAA-82D7-45F9-9037-58E8D3C2F854</key>
+		<dict>
+			<key>xpos</key>
+			<real>330</real>
+			<key>ypos</key>
+			<real>390</real>
+		</dict>
+		<key>6F7CEEFB-7CA2-431D-896F-D6A713964B57</key>
+		<dict>
+			<key>note</key>
+			<string>Oxford Dictionary of English</string>
+			<key>xpos</key>
+			<real>650</real>
+			<key>ypos</key>
+			<real>195</real>
+		</dict>
+		<key>761778DB-3FD1-4498-9E85-CDE066A12538</key>
+		<dict>
+			<key>colorindex</key>
+			<integer>9</integer>
+			<key>note</key>
+			<string>dummy hotkey</string>
+			<key>xpos</key>
+			<real>650</real>
+			<key>ypos</key>
+			<real>15</real>
+		</dict>
+		<key>7D522442-A9A5-4103-AC3E-5373DB98AC9F</key>
+		<dict>
+			<key>xpos</key>
+			<real>185</real>
+			<key>ypos</key>
+			<real>610</real>
+		</dict>
+		<key>87974FBD-8D00-4C48-867B-AD25789AFA4E</key>
+		<dict>
+			<key>xpos</key>
+			<real>550</real>
+			<key>ypos</key>
+			<real>220</real>
+		</dict>
+		<key>8AB07846-96C7-4410-B442-8115A8099817</key>
+		<dict>
+			<key>note</key>
+			<string>thes live search</string>
+			<key>xpos</key>
+			<real>970</real>
+			<key>ypos</key>
+			<real>935</real>
+		</dict>
+		<key>B1C33335-D970-4488-8953-913D6C7E3D6F</key>
+		<dict>
+			<key>xpos</key>
+			<real>30</real>
+			<key>ypos</key>
+			<real>280</real>
+		</dict>
+		<key>C66C40F9-EA29-407D-981A-4A4EF6A09E86</key>
+		<dict>
+			<key>note</key>
+			<string>Oxford Dictionary of English</string>
+			<key>xpos</key>
+			<real>660</real>
+			<key>ypos</key>
+			<real>1125</real>
+		</dict>
+		<key>C6850BD6-BCFE-456F-AF77-59A4F8F5D50A</key>
+		<dict>
+			<key>xpos</key>
+			<real>30</real>
+			<key>ypos</key>
+			<real>390</real>
+		</dict>
+		<key>CE509E43-D9A7-4B99-AFA6-6FEEB4D26442</key>
+		<dict>
+			<key>colorindex</key>
+			<integer>9</integer>
+			<key>note</key>
+			<string>dummy script filter</string>
+			<key>xpos</key>
+			<real>970</real>
+			<key>ypos</key>
+			<real>15</real>
+		</dict>
+		<key>D5CD47DF-5B1A-4F3C-A157-439E83DAF8A4</key>
+		<dict>
+			<key>note</key>
+			<string>ddg live search</string>
+			<key>xpos</key>
+			<real>970</real>
+			<key>ypos</key>
+			<real>580</real>
+		</dict>
+		<key>DAF11780-1DF3-4619-8FDB-D04273A9D9C9</key>
+		<dict>
+			<key>note</key>
+			<string>Oxford Dictionary of English</string>
+			<key>xpos</key>
+			<real>810</real>
+			<key>ypos</key>
+			<real>195</real>
+		</dict>
+		<key>DDCF3ACD-B514-4FA9-BA97-C76C9A33B97E</key>
+		<dict>
+			<key>note</key>
+			<string>Oxford Dictionary of English</string>
+			<key>xpos</key>
+			<real>665</real>
+			<key>ypos</key>
+			<real>910</real>
+		</dict>
+		<key>EA71FA7B-F359-4998-9657-DA10E2644E4F</key>
+		<dict>
+			<key>xpos</key>
+			<real>185</real>
+			<key>ypos</key>
+			<real>500</real>
+		</dict>
+		<key>EAFA3DE4-7416-4CD3-94A2-91E6A70F554B</key>
+		<dict>
+			<key>colorindex</key>
+			<integer>9</integer>
+			<key>note</key>
+			<string>dummy junction</string>
+			<key>xpos</key>
+			<real>550</real>
+			<key>ypos</key>
+			<real>40</real>
+		</dict>
+		<key>F7170828-96FA-4241-A50B-974496E7A1FC</key>
+		<dict>
+			<key>note</key>
+			<string>router</string>
+			<key>xpos</key>
+			<real>210</real>
+			<key>ypos</key>
+			<real>15</real>
+		</dict>
+		<key>FC218252-D491-4B11-A89A-C63B3C9E6795</key>
+		<dict>
+			<key>note</key>
+			<string>Oxford Dictionary of English</string>
+			<key>xpos</key>
+			<real>1025</real>
+			<key>ypos</key>
+			<real>200</real>
+		</dict>
+	</dict>
+	<key>userconfigurationconfig</key>
+	<array/>
+	<key>variablesdontexport</key>
+	<array/>
+	<key>version</key>
+	<string>0.2.20</string>
+	<key>webaddress</key>
+	<string>https://github.com/mr-pennyworth/alfred-better-dictionaries</string>
+</dict>
+</plist>
